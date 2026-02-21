@@ -1,27 +1,24 @@
-# Thumbnail A/B Tester 🎨
+# Thumbnail A/B Tester
 
-A simple tool to A/B test YouTube thumbnails before publishing.
+Track and compare YouTube thumbnail CTR performance across variants.
 
 ## Features
 
-- **Side-by-side comparison**: View thumbnail variants next to each other
-- **Simulated YouTube feed**: See how thumbnails look in a realistic YouTube layout
-- **Vote tracking**: Get feedback from others on which thumbnail performs best
-- **CTR prediction**: Analyze visual elements (contrast, text readability, face detection)
-- **Export results**: Save comparison data for future reference
+- **A/B/C testing** - compare unlimited thumbnail variants per video
+- **CTR tracking** - input impressions & clicks, auto-calculate CTR
+- **Visual comparison** - bar charts showing CTR per variant
+- **Winner selection** - auto-pick best performing variant
+- **Test history** - review past completed tests
+- **Thumbnail preview** - upload/paste thumbnail images per variant
+- **Dark mode** support
 
 ## How It Works
 
-1. Upload 2-4 thumbnail variants for a video
-2. Share the comparison link with your audience/team
-3. Collect votes and see which thumbnail wins
-4. Use the simulated feed view to see thumbnails in context
-
-## Tech Stack
-
-- Next.js 15
-- React 19
-- No database needed - uses local storage + shareable URLs
+1. Create a new test for a video
+2. Add variants (A, B, C...)
+3. Swap thumbnails on YouTube every 24-48h
+4. Log impressions & clicks from YouTube Studio
+5. Compare CTR and pick a winner
 
 ## Getting Started
 
@@ -30,10 +27,10 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+## Future Ideas
 
-## Use Cases
-
-- **Content creators**: Test thumbnails before publishing
-- **YouTube agencies**: Compare options with clients
-- **A/B testing**: Run informal tests with your community
+- YouTube Data API auto-import metrics
+- Statistical significance calculator
+- Thumbnail image upload & side-by-side preview
+- Scheduled thumbnail swap reminders
+- Historical CTR trend charts
